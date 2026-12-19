@@ -5,7 +5,7 @@
     "": {
       "name": "@culpritsql/ci",
       "dependencies": {
-        "@culpritsql/plans": "^0.7.2",
+        "@culpritsql/plans": "^0.7.3",
       },
       "devDependencies": {
         "@types/node": "^22.15.3",
@@ -15,7 +15,7 @@
     },
   },
   "packages": {
-    "@culpritsql/plans": ["@culpritsql/plans@0.7.2", "", {}, "sha512-YQPbnFeUGnNC2j/nu3akmei2Qny+UMe570r/cZI/7Gjpc7sJ4Q4/+ln7jWkj3LOdJ5PlzT2XOQvTY4bb9W1YOQ=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.7.3", "", {}, "sha512-nlaGPq9JxdNy++1nH2YbB+9RwjAOE9FDKluwXywdJId0D/40SnRQ+mIELiMvRsu38TnMgBDmoUyfbg5fg12eKg=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.25.12", "", { "os": "aix", "cpu": "ppc64" }, "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA=="],
 
